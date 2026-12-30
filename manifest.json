@@ -1,0 +1,60 @@
+{
+  "schema_version": "4.0",
+  "slug": "metaleadsync-whatsapp-instant-capture-roi",
+  "name": "MetaLeadSync: WhatsApp Instant Capture & ROI",
+  "platform": "meta",
+  "niche": "Meta (Facebook, Instagram & WhatsApp Cloud) • Lead Ads Instant WhatsApp Capture & Speed-to-Lead ROI",
+  "pitch_summary": "Stop losing R$ 5,000/month in qualified leads. Instantly calculate your 'Speed-to-Lead' revenue leak and automate the WhatsApp handoff to recover 40% of lost sales in 10 seconds.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "calculate_speed_to_lead_roi",
+    "generate_whatsapp_click_to_chat_link",
+    "simulate_lead_response_recovery"
+  ],
+  "sample_payload": {
+    "monthly_lead_volume": 500,
+    "average_lead_value": 250.0,
+    "current_response_time_minutes": 45,
+    "target_response_time_minutes": 2,
+    "current_conversion_rate_percent": 5.0,
+    "whatsapp_opt_in_rate_percent": 60.0,
+    "is_b2b_service": true
+  },
+  "scopes": [],
+  "payment_url": "https://www.cronorio.com.br/venture-studio/apps/metaleadsync-whatsapp-instant-capture-roi/checkout.php?plan=Pro&amount=149.9&currency=brl",
+  "value_hook": "Calculate your 'Lost Revenue' from Slow Lead Response in 10 Seconds – No Login Required",
+  "aha_metric_label": "R$ 12,500.00 / Mês em Vendas Perdidas",
+  "free_tier_limit": "3 ROI simulations/dia + 1 WhatsApp link generation",
+  "paywall_trigger": "Clicking 'Generate My Instant WhatsApp Recovery Bot' or 'Download Full ROI Report'",
+  "pricing_anchor_roi": "Costs R$ 149.90/mo. Recovers R$ 12,500/mo in lost sales. ROI: 83x. Pays for itself with just 1 recovered lead.",
+  "faq_items": [
+    {
+      "question": "How does Meta Lead Ads connect to WhatsApp instantly?",
+      "answer": "We use the Meta Graph API to detect new leads and instantly trigger a WhatsApp Cloud API message with a pre-filled CTA, reducing response time from hours to seconds."
+    },
+    {
+      "question": "Do I need to install any software on my computer?",
+      "answer": "No. This is a cloud-based SaaS. You just connect your Meta Business Manager and WhatsApp Business Account via OAuth, and the automation runs 24/7."
+    },
+    {
+      "question": "What is the 'Speed-to-Lead' metric?",
+      "answer": "It measures the time between a lead submitting a form and receiving your first response. Studies show responding within 5 minutes increases conversion by 9x compared to 30 minutes."
+    }
+  ],
+  "seo_keywords": [
+    "meta lead ads whatsapp integration",
+    "speed to lead calculator",
+    "automate whatsapp from facebook leads",
+    "lead response time roi",
+    "meta ads lost revenue calculator"
+  ],
+  "whatsapp_share_text": "🚨 I just found out I'm losing R$ 12,500/month because I reply to leads too slowly! Check your own 'Speed-to-Lead' ROI in 10 seconds (no login): [LINK] 📉➡️📈",
+  "critic_score": 87,
+  "critic_axes": {
+    "urgent_pain_willingness_to_pay": 18,
+    "instant_aha_no_friction": 19,
+    "organic_seo_whatsapp_viral": 18,
+    "daily_weekly_retention": 12,
+    "low_marketplace_gatekeeping": 20
+  }
+}
